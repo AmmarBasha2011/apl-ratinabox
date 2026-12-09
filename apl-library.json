@@ -1,20 +1,20 @@
 {
-  "name": "ratinabox",
-  "package": "ratinabox",
-  "version": "1.0.0",
-  "title": "مكتبة ratinabox — مكتبة ratinabox للغة APL للغة APL",
-  "description": "مكتبة ratinabox للغة APL. كلمات عربية للغة APL تلف حزمة ratinabox.",
-  "entry": "ratinabox_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ratinabox"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ratinabox"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ratinabox"
+ "name": "ratinabox",
+ "package": "ratinabox",
+ "version": "1.0.0",
+ "title": "مكتبة ratinabox للغة APL",
+ "description": "مكتبة ratinabox للغة APL. كلمات عربية للغة APL تلف حزمة ratinabox.",
+ "entry": "ratinabox_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ratinabox"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ratinabox"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ratinabox"
 }
